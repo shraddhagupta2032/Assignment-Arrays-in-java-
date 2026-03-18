@@ -1,0 +1,53 @@
+﻿Ques 1. What is the default value of Array for different data types?
+Ans - In Java, when an array is created, its elements are automatically initialized with default values. These default values depend on the data type of the array elements (like 0, false, or null).
+Default Values of Array in Java
+* Integer types (byte, short, int, long) → 0
+* Floating types (float, double) → 0.0
+* Character (char) → '\u0000' (null character)
+* Boolean → false
+* String → null
+* Object/Reference types → null
+________________
+
+
+Ques 2. Can you pass the negative number in Array size?
+Ans - No, you cannot pass a negative number as the size of an array in Java. If you try to do so, it will throw a NegativeArraySizeException at runtime.
+________________
+
+
+Ques 3. Where does Array stored in JVM memory ?
+Ans - In Java, arrays are stored in Heap memory of the JVM. The reference (variable) of the array is stored in Stack memory, while the actual array elements are stored in the Heap
+________________
+
+
+Ques 4. What are the disadvantages of arrays?
+Ans - Disadvantages of Array
+* Fixed Size → Once created, size cannot be changed
+* Memory Wastage → Extra space may remain unused or insufficient
+* Homogeneous Data → Can store only same type of elements
+* Insertion/Deletion is Difficult → Requires shifting elements (time-consuming)
+* No Built-in Methods → No direct support for operations like add, remove, resize
+________________
+
+
+Ques 5. What is an Anonymous Array in Java ? Give an example?
+Ans - An anonymous array is an array that is created without assigning it to a reference variable. It is used for one-time use, mostly while passing values directly to a method.
+Example - new int[]{10, 20, 30}
+________________
+
+
+Ques 6. What are the different ways to traverse an Array in java?
+Ans -
+* Using for loop → Traditional method using index
+* Using enhanced for loop (for-each) → Directly accesses elements
+* Using while loop → Condition-based traversal
+
+
+________________
+
+
+Ques 7. What is the difference between length and length() method Give an Examples?
+Ans - In Java, length and length() are used to find the size, but they are different in nature. The length is a property (variable) used with arrays to get the number of elements, whereas length() is a method used with String to get the number of characters.
+* length → property, used for arrays
+* length() → method, used for String
+________________
